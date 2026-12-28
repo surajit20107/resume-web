@@ -102,8 +102,26 @@ export const defaultResume = {
 
   projects: [
     {
+      name: "PDF RAG",
+      tech: "Next.js, React, TypeScript, Node.js, Express.js, BullMQ, Redis, Pinecone, MongoDB, Clerk",
+      links: [
+        {
+          label: "GitHub",
+          value: "github.com/surajit20107/pdf-rag",
+          url: "https://github.com/surajit20107/pdf-rag",
+        },
+      ],
+      bullets: [
+        "Engineered a full-stack Retrieval-Augmented Generation (RAG) application that enables users to ask natural-language questions about uploaded PDFs, generating context-grounded answers from document content.",
+        "Built an end-to-end document ingestion pipeline covering PDF text extraction, chunking with overlapping context, vector embedding using llama-text-embed-v2, and metadata-aware storage in Pinecone.",
+        "Designed asynchronous document processing with BullMQ and Redis, decoupling computationally intensive embedding tasks from the Express.js server and enabling non-blocking uploads with processing-status updates.",
+        "Implemented semantic retrieval using top-k vector similarity search and context-constrained LLM prompting to generate answers grounded in retrieved document chunks.",
+        "Developed an interactive Next.js interface with authenticated document uploads, conversational Q&A, Markdown-rendered responses, and real-time loading indicators.",
+      ],
+    },
+    {
       name: "Code Hawk",
-      tech: "Next.js, TypeScript, AI SDK, Better Auth, PostgreSQL, Prisma, Pinecone, Inngest, Octokit",
+      tech: "Next.js, TypeScript, AI SDK, Google Gemini, Better Auth, PostgreSQL, Prisma, Pinecone, Inngest, Octokit, Polar.sh",
       links: [
         {
           label: "GitHub",
@@ -117,33 +135,16 @@ export const defaultResume = {
         },
       ],
       bullets: [
-        "Engineered an AI-powered pull request review platform using Retrieval-Augmented Generation (RAG) to analyze changed code instead of the entire codebase, reducing unnecessary context processing by 80%.",
-        "Integrated GitHub via Octokit and Inngest to automate PR review workflows, generate code insights, and track developer activity.",
-      ],
-    },
-    {
-      name: "PPTGenie",
-      tech: "React, TanStack Start, TypeScript, AI SDK, Better Auth, Prisma, PostgreSQL, Inngest",
-      links: [
-        {
-          label: "GitHub",
-          value: "github.com/surajit20107/PPTGenie",
-          url: "https://github.com/surajit20107/PPTGenie",
-        },
-        {
-          label: "Live",
-          value: "ppt-genie.vercel.app",
-          url: "https://ppt-genie.vercel.app",
-        },
-      ],
-      bullets: [
-        "Developed an AI-powered presentation generator that transforms natural-language prompts into customizable slide decks using an AI SDK generation pipeline.",
-        "Implemented persistent presentation management with PostgreSQL and Prisma, alongside user authentication and background workflow orchestration.",
+        "Engineered an AI-powered GitHub pull request review platform using Google Gemini and Retrieval-Augmented Generation (RAG) to analyze modified code and generate contextual feedback, reducing unnecessary context processing by 80%.",
+        "Built an event-driven review pipeline using GitHub Webhooks, Octokit, and Inngest to asynchronously process pull requests and automate AI-generated code review comments.",
+        "Implemented GitHub OAuth and multi-repository integration, enabling developers to connect repositories and manage automated code reviews.",
+        "Developed a developer analytics dashboard with 12-month contribution insights, tracking commits, pull requests, reviews, and repository activity.",
+        "Integrated Polar.sh subscription management with tier-based plans and review-credit tracking to support usage-based access and billing.",
       ],
     },
     {
       name: "AI Ticket Agent",
-      tech: "MongoDB, Express.js, React, Node.js, Inngest Agent Kit, Google Generative AI, JWT",
+      tech: "MongoDB, Express.js, React, Node.js, Inngest Agent Kit, Google Generative AI, JWT, Tailwind CSS",
       links: [
         {
           label: "GitHub",
@@ -157,28 +158,10 @@ export const defaultResume = {
         },
       ],
       bullets: [
-        "Automated 70%+ of support-ticket classification by integrating Google Generative AI into an automated triage workflow for 20+ beta users.",
-        "Implemented JWT-based authentication and scoped access control across the MERN stack, with zero reported authentication-related production incidents.",
-      ],
-    },
-    {
-      name: "Autonomous Agent",
-      tech: "Next.js, React, TypeScript, LangChain, LangGraph, Google Gemini AI, Tavily",
-      links: [
-        {
-          label: "GitHub",
-          value: "github.com/surajit20107/Autonomous-Agent",
-          url: "https://github.com/surajit20107/Autonomous-Agent",
-        },
-        {
-          label: "Live",
-          value: "zevinagent.vercel.app",
-          url: "https://zevinagent.vercel.app",
-        },
-      ],
-      bullets: [
-        "Built a multi-step AI research agent using LangGraph, orchestrating Google Gemini and Tavily search for automated information retrieval.",
-        "Reduced manual research time by approximately 60% per session through automated search and retrieval workflows, serving 30+ users.",
+        "Engineered an AI-powered support ticket automation system using Google Generative AI and Inngest Agent Kit to classify incoming tickets and streamline support workflows.",
+        "Automated 70%+ of support-ticket classification, reducing manual triage effort for more than 20 beta users.",
+        "Implemented JWT-based authentication and scoped access control across the MERN stack to secure user sessions and restrict access to authorized resources.",
+        "Developed RESTful APIs and integrated MongoDB to manage support tickets, user data, and ticket-processing workflows.",
       ],
     },
   ],
